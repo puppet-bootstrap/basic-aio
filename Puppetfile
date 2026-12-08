@@ -4,7 +4,7 @@ forge "https://forge.puppet.com/"
 mod 'puppetlabs-stdlib', '10.2.0'
 
 # openvoxdb is needed in order to use exported resources.
-mod 'puppet-openvoxdb', '9.3.0'
+mod 'puppet-openvoxdb', '9.4.0'
 
 # These modules are all dependencies for openvoxdb.
 mod 'puppetlabs-inifile', '6.6.1'
